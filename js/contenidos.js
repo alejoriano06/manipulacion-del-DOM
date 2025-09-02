@@ -17,7 +17,7 @@ cajass.forEach((caja, index) => {
     caja.textContent = 'caja multiple numero ' + index;
     caja.style.color = 'red';
     caja.style.fontSize = '45px';
-    caja.style.textAlign = 'right'
+    caja.style.textAlign = 'left'
 
 }
 
